@@ -4,7 +4,7 @@
  * servidor nenhum: os textos, fotos e compromissos ficam só no
  * navegador do aparelho (localStorage).
  */
-const CACHE_NAME = "meu-diario-v1";
+const CACHE_NAME = "meu-diario-v2";
 const APP_SHELL = [
   "./",
   "./index.html",
