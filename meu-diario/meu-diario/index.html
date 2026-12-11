@@ -1483,14 +1483,7 @@ function bookStandaloneHTML(){
     "<title>Meu Diário — " + esc(state.profile.name || "") + "</title><style>" + css +
     "body{background:#eceff5;margin:0;padding:18px 8px}" +
     "@media print{body{background:#fff;padding:0}.book-page{box-shadow:none;margin:0 auto;page-break-after:always}}" +
-    "<\/style></head><body>" + pagesHTML + "<script>
-if ("serviceWorker" in navigator) {
-  window.addEventListener("load", function () {
-    navigator.serviceWorker.register("./sw.js").catch(function () {});
-  });
-}
-</script>
-</body></html>";
+    "<\/style></head><body>" + pagesHTML + "<scr" + "ipt>if (\"serviceWorker\" in navigator) { window.addEventListener(\"load\", function () { navigator.serviceWorker.register(\"./sw.js\").catch(function () {}); }); }</scr" + "ipt></body></html>";
 }
 $("btnGenerateBook").addEventListener("click", function(){
   var btn = this;
